@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TD' lessU ✦</title>
+<style>
+:root{--lav:#bca8ef;--lav2:#e9e0ff;--blue:#c9e4ff;--ink:#51476d;--muted:#817995;--white:#fff;--line:#eee8fa}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink);background:linear-gradient(135deg,#f8f4ff,#eef8ff 55%,#fff8ff);min-height:100vh}
+body:before{content:"✦  ·  ✧     ✦       ·   ✧";position:fixed;inset:10px 0 auto;text-align:center;color:#b8a8e8;opacity:.55;pointer-events:none;letter-spacing:18px}
+header{max-width:1100px;margin:auto;padding:26px 22px 12px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{font-family:Georgia,serif;font-size:clamp(28px,5vw,43px);letter-spacing:1px;color:#8871c2}.tag{font-size:12px;color:#9389a9;letter-spacing:2px}
+button,.btn{border:0;border-radius:999px;padding:11px 17px;background:#9c87d5;color:white;font-weight:650;cursor:pointer;box-shadow:0 5px 15px #a894d533}
+button.secondary{background:white;color:#77679f;border:1px solid #e6def6;box-shadow:none}
+nav{display:flex;justify-content:center;flex-wrap:wrap;gap:9px;padding:12px 16px}
+nav button{background:#fff;color:#776b91;border:1px solid #eee7fb;box-shadow:none}nav button.active{background:#a995df;color:white}
+main{max-width:1000px;margin:15px auto 60px;padding:0 20px}
+.hero{padding:55px 22px;text-align:center;border:1px solid #fff;border-radius:30px;background:linear-gradient(125deg,#e9ddffdd,#dff1ffdd);box-shadow:0 15px 45px #9f8cc51c;position:relative;overflow:hidden}
+.hero h1{font:clamp(38px,8vw,68px) Georgia,serif;margin:0;color:#8069ba}.hero p{margin:10px 0 20px;color:#807596}.spark{font-size:24px;color:#fff}
+.section-title{text-align:center;font:32px Georgia,serif;color:#8974c0;margin:32px 0 8px}
+.sub{text-align:center;color:#948ba5;margin:0 0 22px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.card{background:#ffffffd9;border:1px solid white;border-radius:22px;padding:22px;box-shadow:0 9px 30px #9c8ac51a}
+.card h3{margin:0 0 7px;color:#7763b0}.card p{margin:0;color:#80788f;line-height:1.5}.emoji{font-size:27px;margin-bottom:10px}
+.jellies{background:linear-gradient(135deg,#e6dcff,#d9edff);border:2px solid white;box-shadow:0 12px 32px #9b86d633;transform:scale(1.015)}
+.posts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:20px}.post{background:#fff;border-radius:18px;padding:16px;border:1px solid var(--line)}.post img,.post video{width:100%;max-height:220px;object-fit:cover;border-radius:12px;margin-bottom:10px}
+footer{text-align:center;padding:30px;color:#a096b2;font-size:13px}
+.panel{max-width:820px;margin:20px auto;background:#ffffffeb;border:1px solid white;border-radius:24px;padding:22px;box-shadow:0 15px 45px #9181b51c}
+.panel h2{font:29px Georgia,serif;color:#806cba;margin:0 0 8px}.note{font-size:13px;color:#8b829d;line-height:1.5}
+label{display:block;font-size:13px;font-weight:650;color:#766b91;margin:14px 0 6px}
+input,textarea,select{width:100%;padding:12px;border:1px solid #e6def4;border-radius:12px;background:#fff;font:inherit;color:#51476d}textarea{min-height:95px;resize:vertical}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:15px}.hidden{display:none!important}
+.adminbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.status{font-size:12px;background:#f0eaff;color:#816db8;border-radius:20px;padding:6px 10px}
+.preview{background:#f8f5ff;border:1px dashed #c9b9ed;border-radius:14px;padding:14px;margin-top:12px;color:#897da2;font-size:13px}
+hr{border:0;border-top:1px solid #eee8f7;margin:20px 0}
+@media(max-width:600px){header{padding:20px 16px}.row{grid-template-columns:1fr}.hero{padding:42px 16px}main{padding:0 14px}.panel{padding:17px}}
+</style>
+</head>
+<body>
+<header><div><div class="brand">TD' lessU ✦</div><div class="tag">A LITTLE WORLD OF MY OWN</div></div><button class="secondary" id="adminOpen">⚙ Panel privado</button></header>
+<nav id="nav">
+<button class="active" data-page="inicio">Inicio</button><button data-page="diario">Mi diario</button><button data-page="jellies">Jellies</button><button data-page="intereses">Mis intereses</button>
+</nav>
+<main id="public">
+<section class="hero"><div class="spark">✧ ✦ ✧</div><h1 id="heroTitle">A little world of my own</h1><p id="heroText">Pequeños momentos, grandes intereses y un espacio hecho a mi manera.</p><a id="channel" class="btn" href="https://whatsapp.com/channel/0029Vb9SoFSKWEKvaNvhpO1j" target="_blank" rel="noopener">Visitar mi canal de WhatsApp ↗</a></section>
+<section id="inicio" class="page"><h2 class="section-title">Bienvenida a mi pequeño mundo</h2><p class="sub">Un lugar para compartir lo que me inspira.</p><div class="cards"><article class="card"><div class="emoji">☁️</div><h3>Mi espacio</h3><p>Un rincón personal para guardar y compartir momentos especiales.</p></article><article class="card jellies"><div class="emoji">🪻 ✨</div><h3>Jellies</h3><p>Noticias, proyectos y contenido de Boom Tharatorn.</p></article><article class="card"><div class="emoji">🎧</div><h3>Mis intereses</h3><p>Música, artistas y todo aquello que me gusta descubrir.</p></article></div></section>
+<section id="diario" class="page hidden"><h2 class="section-title">Mi diario ♡</h2><p class="sub">Fotos, vídeos, pensamientos y momentos.</p><div id="diaryPosts" class="posts"></div></section>
+<section id="jellies" class="page hidden"><h2 class="section-title">Jellies ✦</h2><p class="sub">Novedades, proyectos y contenido de Boom Tharatorn.</p><div id="jellyPosts" class="posts"></div></section>
+<section id="intereses" class="page hidden"><h2 class="section-title">Mis intereses ♡</h2><p class="sub">BTS, Agust D y otros gustos.</p><div class="cards"><article class="card"><div class="emoji">💜</div><h3>BTS</h3><p>Música, recuerdos y proyectos ARMY.</p></article><article class="card"><div class="emoji">🎤</div><h3>Agust D</h3><p>Un espacio para compartir música y novedades.</p></article></div></section>
+</main>
+<section id="admin" class="panel hidden">
+<div class="adminbar"><div><h2>Panel de administración</h2><div class="note">Tu espacio para preparar y organizar publicaciones de TD' lessU.</div></div><span class="status">MODO DEMOSTRACIÓN</span></div>
+<div class="preview"><b>Importante:</b> esta versión es una demostración local. No tiene inicio de sesión seguro ni publica en Internet. Los cambios se guardan en este navegador. No introduzcas contraseñas reales ni información privada.</div>
+<label for="section">¿Dónde quieres publicar?</label><select id="section"><option value="diario">Mi diario</option><option value="jellies">Jellies</option></select>
+<label for="title">Título de la publicación</label><input id="title" placeholder="Ej. Un recuerdo bonito / Novedad Jellies">
+<label for="bodyText">Texto</label><textarea id="bodyText" placeholder="Escribe aquí lo que quieres compartir..."></textarea>
+<div class="row"><div><label for="media">Añadir foto o vídeo</label><input id="media" type="file" accept="image/*,video/*"></div><div><label for="link">Enlace (opcional)</label><input id="link" type="url" placeholder="https://..."></div></div>
+<div id="filePreview" class="preview">La vista previa del archivo aparecerá aquí.</div>
+<div class="actions"><button id="publish">Publicar en la vista previa</button><button class="secondary" id="clearForm">Limpiar</button></div>
+<hr>
+<h3 style="color:#7868a3">Editar presentación</h3>
+<label for="newHeroTitle">Título principal</label><input id="newHeroTitle" value="A little world of my own">
+<label for="newHeroText">Descripción</label><input id="newHeroText" value="Pequeños momentos, grandes intereses y un espacio hecho a mi manera.">
+<div class="actions"><button id="saveHero">Guardar presentación</button><button class="secondary" id="backPublic">Volver a la página</button></div>
+<p class="note" id="feedback" aria-live="polite"></p>
+</section>
+<footer>TD' lessU ✦ · Un pequeño mundo de mi propia creación</footer>
+<script>
+const $=id=>document.getElementById(id);
+let posts=JSON.parse(localStorage.getItem('tdlessu_posts')||'[]'), mediaData='';
+function showPage(name){document.querySelectorAll('.page').forEach(p=>p.classList.add('hidden'));$(name).classList.remove('hidden');document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===name));}
+document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));
+$('adminOpen').onclick=()=>{$('public').classList.add('hidden');$('nav').classList.add('hidden');$('admin').classList.remove('hidden')};
+$('backPublic').onclick=()=>{$('admin').classList.add('hidden');$('public').classList.remove('hidden');$('nav').classList.remove('hidden');showPage('inicio')};
+$('media').addEventListener('change',e=>{const f=e.target.files[0];mediaData='';if(!f){$('filePreview').textContent='La vista previa del archivo aparecerá aquí.';return;}if(f.size>4*1024*1024){$('filePreview').textContent='Archivo mayor de 4 MB: para esta demo no se guarda; usa un enlace a un vídeo o una imagen más pequeña.';return;}const reader=new FileReader();reader.onload=()=>{mediaData=reader.result;$('filePreview').innerHTML='Archivo listo: '+f.name+'<br><small>Se incluirá en esta demostración.</small>'+(f.type.startsWith('image/')?'<br><img style="max-width:100%;max-height:150px;margin-top:8px;border-radius:10px" src="'+mediaData+'">':'');};reader.readAsDataURL(f);});
+$('publish').onclick=()=>{const title=$('title').value.trim(),body=$('bodyText').value.trim(),section=$('section').value,link=$('link').value.trim();if(!title&&!body){$('feedback').textContent='Añade al menos un título o un texto.';return;}posts.unshift({title,body,section,link,media:mediaData,type:$('media').files[0]?.type||'',date:new Date().toLocaleDateString()});try{localStorage.setItem('tdlessu_posts',JSON.stringify(posts));$('feedback').textContent='Publicación añadida a la vista previa.';renderPosts();$('title').value='';$('bodyText').value='';$('link').value='';$('media').value='';mediaData='';$('filePreview').textContent='La vista previa del archivo aparecerá aquí.';}catch(e){posts.shift();$('feedback').textContent='No hay espacio suficiente para guardar ese archivo. Prueba con uno más pequeño o utiliza un enlace.';}};
+$('clearForm').onclick=()=>{$('title').value='';$('bodyText').value='';$('link').value='';$('media').value='';mediaData='';$('filePreview').textContent='La vista previa del archivo aparecerá aquí.';};
+$('saveHero').onclick=()=>{const t=$('newHeroTitle').value, d=$('newHeroText').value;$('heroTitle').textContent=t;$('heroText').textContent=d;localStorage.setItem('tdlessu_hero',JSON.stringify({t,d}));$('feedback').textContent='Presentación actualizada en este navegador.';};
+function renderPosts(){for(const section of ['diario','jellies']){const host=$(section==='diario'?'diaryPosts':'jellyPosts');host.innerHTML='';posts.filter(p=>p.section===section).forEach(p=>{const el=document.createElement('article');el.className='post';if(p.media){if(p.type.startsWith('video/')){const v=document.createElement('video');v.src=p.media;v.controls=true;el.append(v)}else{const img=document.createElement('img');img.src=p.media;img.alt='Imagen de la publicación';el.append(img)}}const h=document.createElement('h3');h.textContent=p.title;const para=document.createElement('p');para.textContent=p.body;el.append(h,para);if(p.link){const a=document.createElement('a');a.href=p.link;a.target='_blank';a.rel='noopener';a.textContent='Abrir enlace ↗';el.append(a)}const small=document.createElement('small');small.textContent=p.date;el.append(small);host.append(el);});if(!host.children.length){host.innerHTML='<p class="sub">Todavía no hay publicaciones aquí.</p>'}}}
+const saved=JSON.parse(localStorage.getItem('tdlessu_hero')||'null');if(saved){$('heroTitle').textContent=saved.t;$('heroText').textContent=saved.d;$('newHeroTitle').value=saved.t;$('newHeroText').value=saved.d}renderPosts();
+</script>
+</body></html>
